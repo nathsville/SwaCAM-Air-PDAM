@@ -6,6 +6,12 @@ Prototipe pencatatan meter air mandiri: pelanggan mengunggah foto, memeriksa ang
 
 Laravel 13 / PHP 8.5+, Inertia.js 3 / React 19 / TypeScript / Tailwind CSS 4 / shadcn/ui, Filament 5 / Livewire 4, MySQL, Redis, Laravel AI SDK (Gemini), Horizon, Fortify, dan Boost (dev). Target deployment: Hostinger VPS Linux, bukan shared hosting. Kebijakan paket dan scope ada di [PRD.md](PRD.md).
 
+## Arsitektur
+
+![Diagram arsitektur SwaCAM Air: Customer Interface (Inertia.js + React) dan Operator Dashboard (Filament + Livewire) menuju Laravel Backend dengan Tariff Engine, Anomaly Detection, Verification Engine, dan Audit Log; backend terhubung ke Google Gemini API, MySQL, Redis, Private Filesystem, serta Hostinger VPS. Integrasi Lontara+ dan Sistem PDAM masih berupa Mock API simulasi (P1).](docs/architecture.png)
+
+Diagram di atas menggambarkan arsitektur prototipe dan rencana integrasi ekosistem Lontara+. **Integrasi Lontara+ dan Sistem PDAM masih berupa Mock API simulasi (P1), bukan integrasi resmi yang sudah berjalan.** Rincian scope dan batasan ada di [PRD.md](PRD.md).
+
 ## Setup lokal
 
 1. Gunakan PHP 8.5+ dengan ekstensi Laravel, `gd`, `intl`, `pdo_mysql`, dan `zip`; `pdo_sqlite` diperlukan untuk tes terisolasi. Node.js 22+ dan Composer 2 diperlukan.
